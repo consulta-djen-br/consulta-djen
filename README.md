@@ -30,7 +30,7 @@ As preferências de cada pessoa ficam no navegador dela (localStorage), então u
 
 As duas páginas já vêm sem bloqueio de indexação, com descrição, endereço canônico e cartão de compartilhamento.
 Para o Google descobrir o site mais rápido: no Search Console, adicione a propriedade por prefixo de URL
-`https://consulta-djen-br.github.io/consulta-djen/`, confirme a posse (marcação HTML ou arquivo) e envie o `sitemap.xml`.
+`https://indagatio.com.br/`, confirme a posse (marcação HTML ou arquivo) e envie o `sitemap.xml`.
 A indexação leva de alguns dias a algumas semanas. Não é possível usar `robots.txt` aqui, porque o site fica em um subcaminho de `github.io`.
 
 ## Observações
